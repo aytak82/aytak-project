@@ -1,0 +1,34 @@
+.about-box {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  width: auto;
+  align-items: center;
+  
+}
+
+.about-box img {
+  width: 300px;
+  border-radius: 50%;
+  height: 300px;
+  left: 110px;
+  position: relative;
+}
+ .about h1{
+    font-size: 30px;
+ }
+
+ @media (max-width: 768px){
+   .about-box{
+        flex-flow: column;
+        display: flex;
+      }
+      .about-box img{
+        right: 0px;
+        width: 150px;
+        height: 150px;
+        left: 0px;
+      }
+ }

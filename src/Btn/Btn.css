@@ -1,0 +1,13 @@
+.btn {
+  background: #91dafc;
+  padding: 12px 25px;
+  border-radius: 8px;
+  display: inline-block;
+  text-decoration: none;
+  margin-top: 30px;
+}
+
+.btn a{
+  text-decoration: none;
+  
+}

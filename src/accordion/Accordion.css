@@ -1,0 +1,44 @@
+.accordion-container {
+  width: 90%;
+  margin: 40px auto;
+  direction: rtl;
+}
+
+.accordion-item {
+  margin-bottom: 15px;
+}
+
+.accordion-title {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  padding: 18px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+
+  background: linear-gradient(
+    to left,
+    #2196f3,
+    #0057d8
+  );
+
+  border-radius: 10px;
+}
+
+.accordion-content {
+  background: white;
+  padding: 25px;
+  border-radius: 0 0 10px 10px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+.accordion-content ul {
+  line-height: 2.2;
+}

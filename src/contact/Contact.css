@@ -1,0 +1,37 @@
+/* ظرف اصلی که دکمه و باکس را در خود نگه می‌دارد */
+.contact-wrapper-container {
+  position: relative; /* این بسیار مهم است */
+  display: inline-block;
+  margin: 0 auto;
+}
+
+/* باکس شماره تماس */
+.contact-info-box {
+  position: absolute; /* موقعیت‌دهی نسبت به ظرف اصلی */
+  top: 110%; /* کمی پایین‌تر از دکمه قرار می‌گیرد */
+  left: 50%;
+  transform: translateX(-50%); /* دقیقاً وسط‌چین می‌شود */
+  
+  /* ظاهر باکس */
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  white-space: nowrap; /* شماره تماس در یک خط بماند */
+  text-align: center;
+  border: 1px solid #e0e0e0;
+}
+
+/* استایل برای موبایل */
+@media (max-width: 768px) {
+  .contact-info-box {
+    position: fixed; /* در موبایل به پایین صفحه می‌چسبد */
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    height: 70px;
+  }
+}
+
